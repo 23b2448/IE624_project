@@ -1,0 +1,48 @@
+# IE624 verified financial QA agent - run configuration.
+# Model IDs: run `python run.py list-models` first and paste the exact IDs here.
+
+seed: 624
+data_dir: data            # FinQA dev.json / test.json (downloaded automatically if missing)
+cache_dir: cache          # every model call is appended here (keep this folder on Google Drive)
+out_dir: out              # scores, tables, figures
+
+sample:
+  dev:  {n_3plus: 14, n_2: 6}
+  test: {n_3plus: 40, n_2: 20}
+  exclude_ops: [greater]   # yes/no answers do not fit numeric scoring
+
+scoring:
+  rel_tol: 0.01            # |pred - gold| <= max(rel_tol*|gold|, abs_tol)
+  abs_tol: 0.000001         # only to handle gold = 0; 0.005 wrongly accepted 0 for small ratios (fixed 26 Nov)
+  allow_percent_scale: true   # 1.57 vs 0.0157 counts as a match (logged separately)
+
+models:
+  # Baseline and agent MUST use the same model.
+  agent:
+    provider: gemini
+    name: gemini-3.1-flash-lite     # frozen after the pilots (3.5 Flash Lite and Gemma were not usable)
+    temperature: 0
+    json_mode: true
+    rpm: 15
+    tpm: 250000
+    rpd: 500
+  # V1 evidence check + V2 independent expression
+  small:
+    provider: gemini
+    name: gemini-3.5-flash-lite     # Gemma 4 31B was overloaded (503) on 26 Nov
+    temperature: 0
+    json_mode: true
+    rpm: 15
+    tpm: 250000
+    rpd: 500
+  # V3 independent re-derivation: a different model family from the agent
+  rederive:
+    provider: groq
+    name: openai/gpt-oss-120b       # fallback: qwen/qwen3.8-27b
+    temperature: 0
+    json_mode: true
+    reasoning_effort: low
+    rpm: 30
+    tpm: 8000
+    rpd: 1000
+    tpd: 200000

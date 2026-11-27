@@ -1,0 +1,189 @@
+{
+ "CDNS/2018/page_31.pdf-1": {
+  "status": "fixed",
+  "accept": [
+   17020.31193326079
+  ],
+  "note": "gold assumes the index was 100 at purchase; it was 110.28 on 1/3/2015"
+ },
+ "ETR/2002/page_24.pdf-4": {
+  "status": "fixed",
+  "accept": [
+   0.5209125475285171
+  ],
+  "note": "gold divides the change by the new value (1200-411)/411; correct base is 2001 revenue 789"
+ },
+ "ETR/2011/page_324.pdf-3": {
+  "status": "ambiguous",
+  "accept": [
+   11378.75,
+   11.37875
+  ],
+  "note": "gold program reuses #0 (bug); table in thousands, question asks millions"
+ },
+ "IP/2005/page_19.pdf-3": {
+  "status": "fixed",
+  "accept": [
+   1899.0
+  ],
+  "note": "gold program adds const_3 and divides by 2 (bug)"
+ },
+ "ETR/2015/page_131.pdf-4": {
+  "status": "ambiguous",
+  "accept": [
+   916.0,
+   128.0
+  ],
+  "note": "gold adds installment counts to amounts; value of notes = 7x108 + 8x20"
+ },
+ "JPM/2018/page_110.pdf-1": {
+  "status": "ambiguous",
+  "accept": [
+   221866.0,
+   216562.0
+  ],
+  "note": "table has period-end and average rows; question does not say which"
+ },
+ "CB/2010/page_200.pdf-3": {
+  "status": "fixed",
+  "accept": [
+   708716.6666666666
+  ],
+  "note": "gold program adds const_3 and divides by 2 (bug)"
+ },
+ "SLB/2012/page_44.pdf-3": {
+  "status": "ambiguous",
+  "accept": [
+   0.258529776674938,
+   16.67
+  ],
+  "note": "'by how much did it increase' admits $ or %"
+ },
+ "AMT/2004/page_81.pdf-3": {
+  "status": "fixed",
+  "accept": [
+   -0.016304347826086956
+  ],
+  "note": "gold uses 2006->2007 values; 2007=92.0, 2008=90.5"
+ },
+ "LMT/2014/page_77.pdf-1": {
+  "status": "fixed",
+  "accept": [
+   325.76666666666665
+  ],
+  "note": "gold program adds const_3 and never divides (bug); answer field 325.7"
+ },
+ "ETR/2017/page_372.pdf-1": {
+  "status": "fixed",
+  "accept": [
+   704.25
+  ],
+  "note": "gold program adds const_2 (bug); answer field 704.25"
+ },
+ "CME/2017/page_40.pdf-1": {
+  "status": "fixed",
+  "accept": [
+   0.2993179359733882
+  ],
+  "note": "gold takes the 5th root of the gain instead of the growth factor"
+ },
+ "CME/2017/page_40.pdf-2": {
+  "status": "fixed",
+  "accept": [
+   0.15790014961022392
+  ],
+  "note": "gold takes the 5th root of the gain instead of the growth factor"
+ },
+ "GS/2018/page_69.pdf-2": {
+  "status": "fixed",
+  "accept": [
+   2.592920353982301
+  ],
+  "note": "2017 was 13% higher than 2016, so 2016 = 2.93/1.13 (gold uses 2.93 x 0.87)"
+ },
+ "SNA/2007/page_69.pdf-3": {
+  "status": "ambiguous",
+  "accept": [
+   -0.0571428571428572,
+   0.0571428571428572
+  ],
+  "note": "gold uses 2007 values; 2005=-3.5, 2006=-3.7; sign convention ambiguous"
+ },
+ "DRE/2008/page_46.pdf-3": {
+  "status": "fixed",
+  "accept": [
+   139801.0
+  ],
+  "note": "gold program adds const_3 and divides by 2 (bug); answer field 139801"
+ },
+ "ETR/2011/page_301.pdf-3": {
+  "status": "ambiguous",
+  "accept": [
+   37079.75,
+   37.07975,
+   148319.0
+  ],
+  "note": "question omits 'average'; gold program buggy; answer field 37079.75"
+ },
+ "JPM/2008/page_117.pdf-1": {
+  "status": "ambiguous",
+  "accept": [
+   35000000.0,
+   35.0
+  ],
+  "note": "table is in millions; 35 (millions) is also correct"
+ },
+ "CDW/2015/page_93.pdf-2": {
+  "status": "fixed",
+  "accept": [
+   -0.017897915702823328,
+   0.017897915702823328
+  ],
+  "note": "gold divides shares by expense (inverted); expense per share 2013 0.1105 vs 2014 0.1284"
+ },
+ "CE/2016/page_19.pdf-4": {
+  "status": "fixed",
+  "accept": [
+   0.38372093023255816
+  ],
+  "note": "gold program computes an average, not a percentage change"
+ },
+ "GRMN/2008/page_85.pdf-2": {
+  "status": "ambiguous",
+  "accept": [
+   0.1022217740580148,
+   -0.1022217740580148
+  ],
+  "note": "order of the difference is ambiguous"
+ },
+ "AMT/2012/page_118.pdf-4": {
+  "status": "ambiguous",
+  "accept": [
+   0.94,
+   1692.0
+  ],
+  "note": "'how many' admits a count (1692) or the share 94%"
+ },
+ "ETFC/2012/page_43.pdf-3": {
+  "status": "ambiguous",
+  "accept": [
+   0.1342281879194631,
+   -0.1342281879194631,
+   2.0,
+   -2.0
+  ],
+  "note": "'change' admits absolute or relative, sign convention ambiguous"
+ },
+ "DG/2005/page_44.pdf-2": {
+  "status": "fixed",
+  "accept": [
+   2.1
+  ],
+  "note": "gold adds a charge from before 2003 and drops 2003-2004 store charges"
+ },
+ "JPM/2009/page_175.pdf-4": {
+  "status": "ill_posed",
+  "accept": [],
+  "note": "'total equity' is not a report item; gold computes net trading assets. Excluded from accuracy."
+ }
+}

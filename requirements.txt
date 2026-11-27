@@ -1,0 +1,7 @@
+google-genai>=1.0
+groq>=0.30
+pyyaml
+numpy
+scipy
+pandas
+matplotlib
